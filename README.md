@@ -67,17 +67,49 @@
 
 ### 📚 Courses I Teach
 
-| Course | Code | Level |
-|--------|------|-------|
-| 🤖 AI Literacy *(Yapay Zeka Okuryazarlığı)* | HAY412 | Undergraduate |
-| 🧠 Fundamentals of Artificial Intelligence *(Temel Yapay Zeka)* | TYZ171 | Undergraduate |
-| 💻 Fundamentals of Information Technologies *(Temel Bilgi Teknolojileri)* | TEB161 | Undergraduate |
-| 🛠️ AI Applications *(Yapay Zeka Uygulamaları)* | BPO228 / BPU278 | Associate Degree |
+> 👆 Click a semester to see the courses I taught.
+
+<details open>
+<summary><b>🗓️ Fall 2026–2027 (current semester) · 7 courses</b></summary>
+
+| Course | Code | Program / Level |
+|--------|------|-----------------|
+| 🧠 Fundamentals of Artificial Intelligence *(Temel Yapay Zekâ)* | TYZ171 | Undergraduate · 10 departments |
+| 🤖 Machine Learning *(Makine Öğrenmesi)* | KBU221 | Associate Degree · Corporate IT Specialist |
+| 🧩 Foundations of Artificial Intelligence *(Yapay Zekâ Temelleri)* | YZO101 | Associate Degree · AI Operatörlüğü |
+| 📈 Fundamentals of Data Science *(Veri Bilimi Temelleri)* | YZO103 | Associate Degree · AI Operatörlüğü |
 | 📊 Data Analysis *(Veri Analizi)* | BPO225 | Associate Degree |
+| 💻 Introduction to Information Technologies *(Bilişim Teknolojilerine Giriş)* | BLT105 | Associate Degree · Cisco NetAcad IT Essentials based |
+| 🚀 AI-Assisted Modern Software Development *(Yapay Zekâ Destekli Modern Yazılım Geliştirme)* | MYE104 | Micro-credential Program |
+
+</details>
+
+<details>
+<summary><b>🌸 Spring 2025–2026 · 2 courses</b></summary>
+
+| Course | Code | Program / Level |
+|--------|------|-----------------|
+| 🤖 AI Literacy *(Yapay Zeka Okuryazarlığı)* | HAY412 | Undergraduate |
+| 🛠️ AI Applications *(Yapay Zeka Uygulamaları)* | BPO228 / BPU278 | Associate Degree |
+
+</details>
+
+<details>
+<summary><b>🍂 Fall 2025–2026 · 3 courses</b></summary>
+
+| Course | Code | Program / Level |
+|--------|------|-----------------|
+| 💻 Fundamentals of Information Technologies *(Temel Bilgi Teknolojileri)* | TEB161 | Undergraduate |
 | 🔒 Introduction to Information Security *(Bilgi Güvenliğine Giriş)* | BPO237 / BPU291 | Associate Degree |
 | 🌐 Back-end Development with Node.js *(Node.js ile Arkayüz Geliştirme)* | BPO213 / BPU283 | Associate Degree |
----
 
+</details>
+
+### 🎓 Interactive Study Tools for My Students
+
+- 🐝 [**TYZ171 Final Study Module**](https://haticetheengineer.github.io/TYZ171_QuizApp/) — 500 questions with explanations + flash cards
+- 💻 [**BLT105 Weekly Quiz**](https://haticetheengineer.github.io/BLT105_QuizApp/) — 580 questions by week (4–14) + flash cards
+- 📊 [**Data Analysis Quiz**](https://haticetheengineer.github.io/kun_data_analysis_/) — topic-based practice questions
 
 ---
 
