@@ -169,6 +169,30 @@ Hands-on micro-credential course where students build real software with AI codi
 | 🌤️ [**Havam**](https://github.com/haticetheengineer/havam) | Weather app (Open-Meteo) with forecasts and favourite cities |
 | 💰 [**Cüzdanım**](https://github.com/haticetheengineer/cuzdanim) | Personal expense tracker with monthly summaries |
 
+**🤖 RAG project series (Python · Gemini · multilingual embeddings · Gradio)**
+
+Students built 10 document-grounded AI apps step by step — from a basic retrieve → augment → generate pipeline to chatbots with verified citations.
+
+<details>
+<summary><b>See all 10 RAG apps</b></summary>
+
+| # | App | What it does |
+|:-:|-----|--------------|
+| 1 | 📄 **PDF Summarizer** | Summarizes a whole PDF (map-reduce) or a chosen topic with page citations |
+| 2 | ❓ **Question Generator** | Creates MCQ, true/false, fill-in, matching and open-ended questions with an answer key; exports to Word |
+| 3 | 🌍 **Turkish–English Document Bot** | Ask in Turkish about an English PDF — cross-lingual retrieval, Turkish answers |
+| 4 | 📊 **Table-Aware Report Bot** | Extracts tables separately (pdfplumber), answers numeric questions with step-by-step calculations |
+| 5 | ⚖️ **Contract Comparator** | Compares two contracts clause by clause; comparison table + Excel export |
+| 6 | 👤 **CV Screener** | Matches CVs to a job description with weighted requirements, evidence quotes and fair-evaluation rules |
+| 7 | 📚 **Paper Summarizer** | Q&A across multiple papers with APA-style citations and an auto-generated literature table |
+| 8 | ✅ **ATS CV Checker** | Code-based format checks + keyword matching against a job ad, with improvement suggestions |
+| 9 | 🏫 **School Regulation Bot** | Chat over article-structured regulations; follow-up question rewriting and code-verified quotes |
+| 10 | 🛠️ **Product Manual Support Bot** | Troubleshoots from a user manual, flags safety risks and drafts a support ticket |
+
+**Concepts covered:** chunking with overlap · sentence embeddings & cosine similarity · retrieval · grounded prompting · hallucination control ("not in the document") · JSON-mode outputs · citation verification · Gradio UIs
+
+</details>
+
 **🎓 Student projects supervised**
 
 <p>
