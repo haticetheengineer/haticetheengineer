@@ -95,10 +95,12 @@
 </details>
 
 <details>
-<summary><b>🍂 Fall 2025–2026 · 3 courses</b></summary>
+<summary><b>🍂 Fall 2025–2026 · 5 courses</b></summary>
 
 | Course | Code | Program / Level |
 |--------|------|-----------------|
+| 🧠 Fundamentals of Artificial Intelligence *(Temel Yapay Zekâ)* | TYZ171 | Undergraduate · 6 departments |
+| 📊 Data Analysis *(Veri Analizi)* | BPO225 / BPU275 | Associate Degree · Computer Programming & Information Security Technology |
 | 💻 Fundamentals of Information Technologies *(Temel Bilgi Teknolojileri)* | TEB161 | Undergraduate |
 | 🔒 Introduction to Information Security *(Bilgi Güvenliğine Giriş)* | BPO237 / BPU291 | Associate Degree |
 | 🌐 Back-end Development with Node.js *(Node.js ile Arkayüz Geliştirme)* | BPO213 / BPU283 | Associate Degree |
