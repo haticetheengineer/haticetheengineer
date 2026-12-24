@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/haticetheengineer">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=5B4FD6&center=true&vCenter=true&width=620&lines=AI+in+Dentistry+%F0%9F%A6%B7;Computer+Vision+%7C+Deep+Learning+%7C+NLP;Former+CERN+Technical+Student+%E2%9A%9B%EF%B8%8F;Teaching+900%2B+students+every+semester+%F0%9F%8E%93" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=5B4FD6&center=true&vCenter=true&width=620&lines=AI+in+Dentistry+%F0%9F%A6%B7;Computer+Vision+%7C+Deep+Learning+%7C+NLP;Former+CERN+Summer+Student+%E2%9A%9B%EF%B8%8F;Former+CERN+Technical+Student+%F0%9F%94%AC;Teaching+900%2B+students+every+semester+%F0%9F%8E%93" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -138,6 +138,44 @@ CERN-THESIS-2021-135 · Karatay University, 2021 · 🔗 [CERN Repository](https
 | 🐝 [TYZ171 Final Study Module](https://haticetheengineer.github.io/TYZ171_QuizApp/) | 500 questions with explanations + flash cards |
 | 💻 [BLT105 Weekly Quiz](https://haticetheengineer.github.io/BLT105_QuizApp/) | 580 questions by week (4–14) + flash cards |
 | 📊 [Data Analysis Quiz](https://haticetheengineer.github.io/kun_data_analysis_/) | Topic-based practice questions |
+
+---
+
+## 🚀 Projects
+
+### 🤖 RAG · LLM Projects
+
+<p align="center">
+  <a href="https://github.com/haticetheengineer/tr-text2sql-agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=haticetheengineer&repo=tr-text2sql-agent&hide_border=true&theme=transparent&title_color=5b4fd6&icon_color=9b5de5&text_color=6e7781" alt="tr-text2sql-agent"/></a>
+  <a href="https://github.com/haticetheengineer/tr-pii-masker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=haticetheengineer&repo=tr-pii-masker&hide_border=true&theme=transparent&title_color=5b4fd6&icon_color=9b5de5&text_color=6e7781" alt="tr-pii-masker"/></a>
+</p>
+
+| Project | What it does | Demo |
+|---------|--------------|:----:|
+| 🗄️ [**tr-text2sql-agent**](https://github.com/haticetheengineer/tr-text2sql-agent) | Turkish text-to-SQL LLM agent (Gemini) — self-correcting SQL loop, read-only safety layers, auto charts | [▶️ Live](https://tr-text2sql-agent.streamlit.app/) |
+| 🛡️ [**tr-pii-masker**](https://github.com/haticetheengineer/tr-pii-masker) | KVKK-compliant Turkish PII detection & masking before RAG/LLM pipelines — TCKN, IBAN, Luhn checks, 11 entity types | [▶️ Live](https://tr-pii-masker.streamlit.app) |
+
+### 🧑‍💻 MYE104 · AI-Assisted Modern Software Development
+
+Hands-on micro-credential course where students build real software with AI coding assistants.
+
+**🖥️ Electron desktop apps (course examples · Electron + Supabase)**
+
+| App | Description |
+|-----|-------------|
+| ✅ [**Görevlerim**](https://github.com/haticetheengineer/gorevlerim) | To-do list — starter project for the course |
+| 💇 [**Randevum**](https://github.com/haticetheengineer/randevum) | Appointment management with conflict prevention and calendar view |
+| 📦 [**Depom**](https://github.com/haticetheengineer/depom) | Stock & warehouse tracking with USB barcode scanning |
+| 🌤️ [**Havam**](https://github.com/haticetheengineer/havam) | Weather app (Open-Meteo) with forecasts and favourite cities |
+| 💰 [**Cüzdanım**](https://github.com/haticetheengineer/cuzdanim) | Personal expense tracker with monthly summaries |
+
+**🎓 Student projects supervised**
+
+<p>
+  <img src="https://img.shields.io/badge/🤖_RAG_Projects-5b4fd6?style=for-the-badge" alt="RAG projects"/>
+  <img src="https://img.shields.io/badge/🎮_Mobile_Games-9b5de5?style=for-the-badge" alt="Mobile games"/>
+  <img src="https://img.shields.io/badge/🖥️_Electron_Desktop_Apps-0e75b6?style=for-the-badge" alt="Electron desktop apps"/>
+</p>
 
 ---
 
